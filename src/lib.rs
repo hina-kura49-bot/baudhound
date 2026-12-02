@@ -8,5 +8,6 @@ pub mod baud;
 pub mod capture;
 pub mod freq;
 pub mod highlight;
+pub mod input;
 pub mod synth;
 pub mod uart;
