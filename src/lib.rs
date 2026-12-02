@@ -6,6 +6,7 @@
 pub mod analyze;
 pub mod baud;
 pub mod capture;
+pub mod export;
 pub mod freq;
 pub mod highlight;
 pub mod input;
