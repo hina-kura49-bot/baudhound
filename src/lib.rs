@@ -3,6 +3,7 @@
 
 #![forbid(unsafe_code)]
 
+pub mod baud;
 pub mod capture;
 pub mod freq;
 pub mod synth;
