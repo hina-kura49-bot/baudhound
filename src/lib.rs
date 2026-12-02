@@ -5,3 +5,5 @@
 
 pub mod capture;
 pub mod freq;
+pub mod synth;
+pub mod uart;
