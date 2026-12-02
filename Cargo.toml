@@ -1,0 +1,23 @@
+[package]
+name = "baudhound"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Find UART pins, baud rate and frame format in logic-analyzer captures, and decode the boot log"
+license = "MIT OR Apache-2.0"
+authors = ["Reflex Hardware Security"]
+readme = "README.md"
+keywords = ["uart", "logic-analyzer", "sigrok", "hardware-hacking", "baud"]
+categories = ["command-line-utilities", "embedded", "development-tools::debugging"]
+exclude = ["/.github"]
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+zip = { version = "9.9.0", default-features = false, features = ["deflate"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
