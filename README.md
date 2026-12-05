@@ -44,6 +44,19 @@ A wrong connection can destroy the target or your analyzer. Before you probe:
 
 ## Install
 
+Prebuilt binaries are published on PyPI for Linux (x86_64 and aarch64, glibc and
+musl), macOS (Apple Silicon and Intel) and Windows (x86_64), so no Rust toolchain is
+needed:
+
+```sh
+pipx install baudhound        # or: uv tool install baudhound, or pip install baudhound
+```
+
+[hwntools](https://github.com/reflex-hs/hwntools) installs it together with the other
+Reflex tools with `pip install "hwntools[tools]"`.
+
+To build from source with Cargo:
+
 ```sh
 # latest version from GitHub (works today)
 cargo install --locked --git https://github.com/reflex-hs/baudhound
@@ -55,7 +68,7 @@ cargo install --locked baudhound
 cargo install --locked --path .
 ```
 
-Requires Rust 1.89 or newer.
+Building from source requires Rust 1.89 or newer.
 
 ## Usage
 
