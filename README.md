@@ -45,8 +45,17 @@ A wrong connection can destroy the target or your analyzer. Before you probe:
 ## Install
 
 ```sh
-cargo install --path .
+# latest version from GitHub (works today)
+cargo install --locked --git https://github.com/reflex-hs/baudhound
+
+# from crates.io (once published)
+cargo install --locked baudhound
+
+# from a checkout
+cargo install --locked --path .
 ```
+
+Requires Rust 1.89 or newer.
 
 ## Usage
 
